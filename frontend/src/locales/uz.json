@@ -1,0 +1,554 @@
+{
+  "common": {
+    "brand": "Avto",
+    "brandAccent": "Uz",
+    "skipToContent": "Asosiy kontentga o'tish",
+    "km": "km",
+    "year": "yil",
+    "allBrands": "Barcha markalar",
+    "loading": "Yuklanmoqda...",
+    "backHome": "Bosh sahifaga qaytish",
+    "stage2Notice": "2-bosqichda to'liq ishga tushiriladi",
+    "close": "Yopish",
+    "cancel": "Bekor qilish"
+  },
+  "nav": {
+    "about": "Biz haqimizda",
+    "features": "Imkoniyatlar",
+    "pricing": "Tariflar",
+    "contact": "Aloqa",
+    "catalog": "Mashinalar",
+    "sellCar": "Mashina sotish",
+    "cart": "Savat",
+    "favorites": "Sevimlilar",
+    "signIn": "Kirish",
+    "getStarted": "Boshlash",
+    "profile": "Profil",
+    "myListings": "Mening e'lonlarim",
+    "adminPanel": "Admin panel",
+    "logout": "Chiqish",
+    "lightLabel": "вЂ Light",
+    "darkLabel": "рџЊ™ Dark",
+    "switchToLight": "Yorug' mavzuga o'tish",
+    "switchToDark": "Qorong'i mavzuga o'tish",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "primaryNav": "Asosiy navigatsiya"
+  },
+  "hero": {
+    "badge": "O'zbekistondagi #1 zamonaviy avto-platforma",
+    "title": "Orzuingizdagi mashinani toping",
+    "subtitle": "Tekshirilgan avtomobillar, shaffof narxlar va bevosita sotuvchilar bilan bog'lanish. O'zingizga mos mashinani soniyalar ichida toping.",
+    "browseCta": "Katalogni ko'rish",
+    "sellCta": "Bepul boshlash",
+    "search": {
+      "brandLabel": "Marka",
+      "brandPlaceholder": "Barcha markalar",
+      "modelLabel": "Model yoki kalit so'z",
+      "modelPlaceholder": "Masalan: Malibu, K5, Model 3...",
+      "priceLabel": "Maksimal narx ($)",
+      "pricePlaceholder": "Masalan: 30000",
+      "submit": "Qidirish"
+    },
+    "stats": {
+      "carsValue": "12,400+",
+      "carsLabel": "Tekshirilgan mashinalar",
+      "sellersValue": "4,850+",
+      "sellersLabel": "Ishonchli sotuvchilar",
+      "satisfactionValue": "98.6%",
+      "satisfactionLabel": "Mamnun xaridorlar"
+    }
+  },
+  "brands": {
+    "badge": "Markalar",
+    "title": "Mashhur avtomobil markalari",
+    "subtitle": "Eng ko'p qidiriladigan markalarni bir bosishda ko'ring",
+    "adsCount": "{{count}} e'lon"
+  },
+  "latestCars": {
+    "badge": "Yangi e'lonlar",
+    "title": "Yangi qo'shilgan mashinalar",
+    "subtitle": "So'nggi tekshirilgan va eng dolzarb avtomobillar to'plami",
+    "viewAll": "Barchasini ko'rish"
+  },
+  "car": {
+    "fuel": {
+      "petrol": "Benzin",
+      "diesel": "Dizel",
+      "hybrid": "Gibrid",
+      "electric": "Elektro"
+    },
+    "transmission": {
+      "automatic": "Avtomat",
+      "manual": "Mexanika"
+    },
+    "favoriteAdd": "Sevimlilarga qo'shish",
+    "favoriteRemove": "Sevimlilardan olib tashlash",
+    "addToCart": "Savatga",
+    "inCart": "Savatda",
+    "negotiable": "Narx kelishiladi",
+    "viewDetails": "Batafsil",
+    "colors": {
+      "white": "Oq",
+      "black": "Qora",
+      "silver": "Kumush",
+      "gray": "Kulrang",
+      "blue": "Ko'k",
+      "red": "Qizil",
+      "emerald": "Yashil",
+      "pearl": "Qaymoq rang"
+    },
+    "bodyTypes": {
+      "sedan": "Sedan",
+      "suv": "Krossover / SUV",
+      "hatchback": "Xetchbek",
+      "minivan": "Miniven",
+      "coupe": "Kupe"
+    }
+  },
+  "categories": {
+    "title": "E'lonlar taxtasi",
+    "budget": "$20 000 gacha",
+    "all": "Barcha e'lonlar"
+  },
+  "about": {
+    "badge": "Biz haqimizda",
+    "title": "Avtomobil oldi-sotdisini shaffof va qulay qilamiz",
+    "description": "AvtoUz вЂ” O'zbekiston bo'ylab xaridorlar va sotuvchilarni birlashtiruvchi yangi avlod raqamli avtomobil bozori. Biz vositachilarsiz, aniq texnik ma'lumotlar va real narxlar asosida xavfsiz bitimlar muhitini yaratamiz.",
+    "points": [
+      "Har bir e'lon moderatsiya va ma'lumot tekshiruvidan o'tadi",
+      "Bozor narxlarini solishtirish va tezkor qidiruv tizimi",
+      "Jismoniy shaxslar va rasmiy avtosalonlar uchun qulay kabinet"
+    ],
+    "cardTitle": "100% Shaffof Tarix",
+    "cardSubtitle": "Yurgan masofasi, rang holati va texnik ko'rik ma'lumotlari ochiq ko'rsatiladi.",
+    "metricLabel": "O'rtacha sotilish vaqti",
+    "metricValue": "6 kun"
+  },
+  "features": {
+    "badge": "Imkoniyatlar",
+    "title": "Nima uchun aynan AvtoUz?",
+    "subtitle": "Mashina qidirish va sotishni maksimal darajada osonlashtiruvchi zamonaviy vositalar",
+    "items": [
+      {
+        "title": "Aqlli qidiruv va filtrlar",
+        "description": "Marka, model, yil, narx, yoqilg'i turi va shahar bo'yicha bir zumda saralang."
+      },
+      {
+        "title": "Tekshirilgan sotuvchilar",
+        "description": "Telefon raqami tasdiqlangan va reytingga ega haqiqiy egalari hamda dilerlar."
+      },
+      {
+        "title": "Shaffof narx tahlili",
+        "description": "O'xshash avtomobillar bozor narxi bilan solishtirib, eng maqbul taklifni tanlang."
+      },
+      {
+        "title": "Sevimlilar va taqqoslash",
+        "description": "Yoqqan mashinalarni saqlab qo'ying va xususiyatlarini yonma-yon solishtiring."
+      },
+      {
+        "title": "Tezkor e'lon joylash",
+        "description": "Atigi 2 daqiqa ichida rasm yuklab, tavsif yozing va minglab xaridorlarga ko'rsating."
+      },
+      {
+        "title": "Mobil qurilmalarga mos",
+        "description": "Telefon, planshet yoki kompyuterda birdek tez va qulay interfeys."
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "Tariflar",
+    "title": "O'zingizga mos rejani tanlang",
+    "subtitle": "Shaxsiy sotuvchilardan tortib yirik avtosalonlargacha moslashuvchan tariflar",
+    "perMonth": "/oy",
+    "popularBadge": "Mashhur",
+    "choosePlan": "Tanlash",
+    "plans": [
+      {
+        "name": "Bepul",
+        "price": "$0",
+        "description": "Shaxsiy avtomobilini sotmoqchi bo'lganlar uchun boshlang'ich reja.",
+        "features": [
+          "Oyiga 2 tagacha faol e'lon",
+          "Har bir e'longa 6 ta rasm",
+          "Asosiy qidiruvda ko'rinish",
+          "30 kunlik e'lon muddati"
+        ]
+      },
+      {
+        "name": "Premium",
+        "price": "$19",
+        "description": "Mashinangizni tezroq sotish uchun ustuvor ko'rinish va tahlil.",
+        "features": [
+          "10 tagacha faol e'lon",
+          "Har bir e'longa 20 ta HD rasm",
+          "Qidiruv natijalarida TOP o'rin",
+          "\"Tekshirilgan\" nishoni va statistika",
+          "24/7 ustuvor qo'llab-quvvatlash"
+        ]
+      },
+      {
+        "name": "Dealer",
+        "price": "$79",
+        "description": "Avtosalonlar va professional avto-bizneslar uchun to'liq yechim.",
+        "features": [
+          "Cheksiz faol e'lonlar",
+          "Avtosalon brend sahifasi",
+          "Jamoa a'zolari uchun ko'p foydalanuvchili kirish",
+          "CRM va API integratsiyasi",
+          "Shaxsiy menejer xizmati"
+        ]
+      }
+    ],
+    "currentPlan": "Joriy tarif",
+    "payment": {
+      "title": "Premium obuna",
+      "subtitle": "Tarifni faollashtirish uchun tasdiqlang",
+      "selectedPlan": "Tanlangan tarif",
+      "secureTitle": "Xavfsiz to'lov",
+      "secureText": "To'lov ma'lumotlari shifrlangan tarzda yuboriladi. Bu demo loyihada real karta yechilmaydi.",
+      "authRequiredTitle": "Davom etish uchun hisob yarating",
+      "authRequiredText": "Premium olish uchun avval ro'yxatdan o'ting. Ro'yxatdan o'tgach, to'lov oynasi avtomatik ochiladi.",
+      "createAccount": "Ro'yxatdan o'tish",
+      "contactTitle": "Aloqa ma'lumoti",
+      "contactSubtitle": "Tarif bo'yicha bog'lanish uchun telefon raqamingizni kiriting.",
+      "phoneLabel": "Telefon raqam",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "phoneError": "Telefon raqamni to'liq kiriting.",
+      "cardTitle": "Karta ma'lumotlari",
+      "cardSubtitle": "To'lovni yakunlash uchun karta ma'lumotlarini kiriting.",
+      "holderLabel": "Karta egasi",
+      "holderPlaceholder": "Ism Familiya",
+      "cardNumberLabel": "Karta raqami",
+      "expiryLabel": "Amal qilish muddati",
+      "demoNote": "Demo: real to'lov olinmaydi, faqat tarif faollashtiriladi.",
+      "freeTitle": "Bepul tarif",
+      "freeText": "Bepul tarifni faollashtirish uchun karta kerak emas. Hisobingiz darhol yangilanadi.",
+      "processing": "Bajarilmoqda...",
+      "payCta": "To'lash {{price}}",
+      "activateFree": "Bepul tarifni faollashtirish",
+      "loggedInAs": "{{email}} sifatida kirgansiz",
+      "loginHint": "Premium olish uchun ro'yxatdan o'ting yoki kiring.",
+      "cardNumberError": "Karta raqamini to'liq kiriting.",
+      "expiryError": "Amal qilish muddatini MM/YY ko'rinishida kiriting.",
+      "holderError": "Karta egasi ismini kiriting.",
+      "genericError": "To'lovni amalga oshirib bo'lmadi. Qayta urinib ko'ring.",
+      "success": "{{plan}} tarifi muvaffaqiyatli faollashtirildi!"
+    }
+  },
+  "testimonials": {
+    "badge": "Mijozlar fikri",
+    "title": "Foydalanuvchilarimiz nima deydi?",
+    "subtitle": "AvtoUz orqali o'z mashinasini topgan va sotgan minglab mijozlar tajribasi",
+    "items": [
+      {
+        "name": "Sardorbek Karimov",
+        "role": "Toshkent вЂў Kia K5 xaridori",
+        "quote": "Qidiruv tizimi juda tez va qulay. Bir haftada o'zimga mos Kia K5 topdim, sotuvchi bilan to'g'ridan-to'g'ri gaplashib, tekshiruvdan o'tkazdik."
+      },
+      {
+        "name": "Madina Rakhimova",
+        "role": "Samarqand вЂў Chevrolet Tracker egasi",
+        "quote": "E'lon joylash juda oson ekan. Premium tarif orqali mashinam 4 kun ichida o'z xaridorini topdi. Dizayni ham ko'zga juda yoqimli!"
+      },
+      {
+        "name": "Jasur Toshmatov",
+        "role": "Apex Auto Salon rahbari",
+        "quote": "Dealer tarifi bizning avtosalon savdolarini 40% ga oshirdi. Hamma e'lonlarni bitta joydan boshqarish va mijozlar oqimini kuzatish juda qulay."
+      }
+    ]
+  },
+  "faq": {
+    "badge": "Ko'p beriladigan savollar",
+    "title": "Savollaringizga javoblar",
+    "subtitle": "Platformadan foydalanish bo'yicha eng ko'p uchraydigan savollar",
+    "items": [
+      {
+        "q": "AvtoUz'da e'lon joylash bepulmi?",
+        "a": "Ha! Bepul tarifda siz oyiga 2 tagacha mashina e'lonini hech qanday to'lovsiz joylashtirishingiz mumkin. Tezroq sotish uchun Premium tarifidan foydalanishingiz mumkin."
+      },
+      {
+        "q": "Mashinalarning texnik holati qanday tekshiriladi?",
+        "a": "Har bir e'lon dastlab moderatsiya va VIN/ma'lumot muvofiqligidan o'tadi. Shuningdek, hamkor avtoservislarimizda to'liq diagnostika buyurtma qilish imkoniyati mavjud."
+      },
+      {
+        "q": "Sotuvchi bilan qanday bog'lanish mumkin?",
+        "a": "Ro'yxatdan o'tganingizdan so'ng mashina sahifasida sotuvchining tasdiqlangan telefon raqami va ichki xabar yuborish tugmasi ochiladi."
+      },
+      {
+        "q": "To'lovlar xavfsizligi qanday ta'minlanadi?",
+        "a": "Tarif to'lovlari shifrlangan himoyalangan kanal orqali amalga oshiriladi. Avtomobil oldi-sotdisi esa amaldagi qonunchilikka muvofiq notarius yoki rasmiy shartnoma orqali bajariladi."
+      },
+      {
+        "q": "Katalog filtrlari va savat qachon ishga tushadi?",
+        "a": "Kengaytirilgan katalog filtrlari, savat, sevimlilar va e'lonlarni boshqarish (CRUD) platformamizning 2-bosqich yangilanishida to'liq ishga tushiriladi."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Mashinangizni bugunoq soting yoki yangisini toping",
+    "subtitle": "Bepul hisob oching va O'zbekistonning eng zamonaviy avtomobil hamjamiyatiga qo'shiling.",
+    "primary": "Hisob ochish",
+    "secondary": "Biz bilan bog'lanish"
+  },
+  "footer": {
+    "description": "O'zbekistonning ishonchli va zamonaviy avtomobil oldi-sotdi platformasi. Shaffof narxlar, qulay interfeys.",
+    "navigation": "Sahifalar",
+    "sections": "Bo'limlar",
+    "contacts": "Bog'lanish",
+    "address": "Namangan sh.",
+    "hours": "DuвЂ“Sha: 09:00 вЂ“ 20:00",
+    "rights": "В© {{year}} AvtoUz. Barcha huquqlar himoyalangan."
+  },
+  "contact": {
+    "badge": "Aloqa markazi",
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Savollaringiz, hamkorlik takliflaringiz yoki texnik yordam kerak bo'lsa, xabar qoldiring.",
+    "formTitle": "Xabar yuborish",
+    "nameLabel": "Ismingiz",
+    "namePlaceholder": "To'liq ismingizni kiriting",
+    "emailLabel": "Email manzil",
+    "emailPlaceholder": "name@example.uz",
+    "subjectLabel": "Mavzu",
+    "subjectPlaceholder": "Masalan: Hamkorlik taklifi",
+    "messageLabel": "Xabar matni",
+    "messagePlaceholder": "Xabaringizni batafsil yozing...",
+    "submit": "Xabarni yuborish",
+    "sending": "Yuborilmoqda...",
+    "successTitle": "Xabaringiz muvaffaqiyatli yuborildi!",
+    "successText": "Mutaxassislarimiz tez orada siz bilan bog'lanishadi. Xabaringiz tizimda saqlandi.",
+    "sendAnother": "Yana xabar yuborish",
+    "info": {
+      "addressTitle": "Manzil",
+      "addressValue": "Toshkent shahri, Yunusobod tumani, Amir Temur shoh ko'chasi, 108-uy",
+      "phoneTitle": "Telefon",
+      "phoneValue": "+998 71 200 45 00",
+      "emailTitle": "Email",
+      "emailValue": "support@avto.uz",
+      "hoursTitle": "Ish vaqti",
+      "hoursValue": "Dushanba вЂ“ Shanba: 09:00 вЂ“ 20:00",
+      "mapTitle": "Toshkent ofisimiz xaritada",
+      "mapSubtitle": "Amir Temur ko'chasi, 108 вЂў Bodomzor metro bekati yaqinida"
+    },
+    "validation": {
+      "nameMin": "Ism kamida 2 ta belgidan iborat bo'lishi kerak",
+      "emailInvalid": "To'g'ri email manzil kiriting",
+      "subjectMin": "Mavzu kamida 3 ta belgidan iborat bo'lishi kerak",
+      "messageMin": "Xabar kamida 10 ta belgidan iborat bo'lishi kerak"
+    }
+  },
+  "auth": {
+    "login": {
+      "badge": "Xush kelibsiz",
+      "title": "Hisobingizga kiring",
+      "subtitle": "AvtoUz imkoniyatlaridan to'liq foydalanish uchun tizimga kiring",
+      "emailLabel": "Email manzil",
+      "emailPlaceholder": "user@avto.uz",
+      "passwordLabel": "Parol",
+      "passwordPlaceholder": "Parolingizni kiriting",
+      "submit": "Kirish",
+      "submitting": "Tekshirilmoqda...",
+      "noAccount": "Hisobingiz yo'qmi?",
+      "registerLink": "Ro'yxatdan o'tish",
+      "demoTitle": "Demo hisobni bir bosishda to'ldirish:",
+      "fillUser": "User demo to'ldirish",
+      "fillAdmin": "Admin demo to'ldirish",
+      "showPassword": "Parolni ko'rsatish",
+      "hidePassword": "Parolni yashirish",
+      "invalidCredentials": "Email yoki parol noto'g'ri",
+      "redirectNotice": "Bu sahifani ko'rish uchun avval tizimga kiring."
+    },
+    "register": {
+      "badge": "Yangi hisob",
+      "title": "Ro'yxatdan o'tish",
+      "subtitle": "Bepul hisob yarating va bir necha soniyada e'lon joylang",
+      "nameLabel": "Ismingiz",
+      "namePlaceholder": "Masalan: Azamat Alimov",
+      "emailLabel": "Email manzil",
+      "emailPlaceholder": "name@example.uz",
+      "phoneLabel": "Telefon raqam",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "passwordLabel": "Parol",
+      "passwordPlaceholder": "Kamida 6 ta belgi",
+      "confirmPasswordLabel": "Parolni tasdiqlang",
+      "confirmPasswordPlaceholder": "Parolni qayta kiriting",
+      "submit": "Ro'yxatdan o'tish",
+      "submitting": "Yaratilmoqda...",
+      "hasAccount": "Allaqachon hisobingiz bormi?",
+      "loginLink": "Kirish",
+      "emailExists": "Bu email manzil bilan hisob allaqachon ro'yxatdan o'tgan",
+      "registerFailed": "Ro'yxatdan o'tishda xatolik yuz berdi. Qayta urinib ko'ring."
+    },
+    "validation": {
+      "nameMin": "Ism kamida 2 ta belgidan iborat bo'lishi kerak",
+      "emailInvalid": "To'g'ri email manzil kiriting",
+      "phoneInvalid": "Telefon raqamini +998 XX XXX XX XX formatida kiriting",
+      "passwordMin": "Parol kamida 6 ta belgidan iborat bo'lishi kerak",
+      "passwordMismatch": "Parollar mos kelmadi"
+    }
+  },
+  "carsPage": {
+    "badge": "Avtomobillar katalogi",
+    "title": "Avtomobillar katalogi",
+    "subtitle": "Barcha tekshirilgan avtomobillar ro'yxati ({{count}} ta e'lon). Qulay filtrlar orqali o'zingizga mos mashinani tanlang.",
+    "activeQuery": "Qidiruv so'rovi",
+    "clearQuery": "Tozalash",
+    "allFuels": "Barcha yoqilg'i turlari",
+    "sortLabel": "Saralash",
+    "sort": {
+      "newest": "Eng yangilari",
+      "priceAsc": "Arzonroqdan qimmatga",
+      "priceDesc": "Qimmatdan arzonga",
+      "yearDesc": "Yili yangilari"
+    },
+    "emptyTitle": "So'rov bo'yicha mashina topilmadi",
+    "emptyText": "Qidiruv parametrlarini o'zgartirib ko'ring yoki barcha mashinalarni ko'rsating."
+  },
+  "favoritesPage": {
+    "title": "Sevimli mashinalar",
+    "subtitle": "Siz saqlab qo'ygan mashinalar ({{count}} ta).",
+    "emptyTitle": "Sevimlilar ro'yxati bo'sh",
+    "emptyText": "Yoqqan mashinalardagi yurakcha tugmasini bosing, ular shu yerda saqlanadi."
+  },
+  "cartPage": {
+    "title": "Savat",
+    "subtitle": "Savatga qo'shilgan avtomobillar ({{count}} ta).",
+    "emptyTitle": "Savatingiz bo'sh",
+    "emptyText": "Katalogdan mashina tanlab В«Savatga qo'shishВ» tugmasini bosing.",
+    "clearCart": "Savatni tozalash",
+    "summaryTitle": "Buyurtma rasmiylashtirish",
+    "itemsCount": "Mashinalar soni",
+    "totalLabel": "Umumiy summa",
+    "noteLabel": "Izoh (ixtiyoriy)",
+    "notePlaceholder": "Masalan: Ertalab soat 10:00 da ko'rikdan o'tkazmoqchiman",
+    "checkoutBtn": "Ariza yuborish",
+    "nameRequired": "Ismingizni kiriting",
+    "phoneRequired": "To'g'ri telefon raqamini kiriting",
+    "checkoutError": "Buyurtma yuborishda xatolik yuz berdi",
+    "orderSuccessTitle": "Arizangiz qabul qilindi!",
+    "orderSuccessText": "Buyurtma raqami: {{id}}. Jami summa: {{total}}. Menejerimiz tez orada bog'lanadi."
+  },
+  "listingsPage": {
+    "title": "Mening e'lonlarim",
+    "subtitle": "Siz joylashtirgan avtomobil e'lonlari ({{count}} ta).",
+    "emptyTitle": "Sizda hali e'lonlar yo'q",
+    "emptyText": "Hoziroq birinchi avtomobilingizni onlayn sotuvga chiqaring.",
+    "deleteBtn": "E'lonni o'chirish"
+  },
+  "adminPage": {
+    "title": "Admin boshqaruv paneli",
+    "subtitle": "Tizimdagi barcha e'lonlar ({{count}} ta)."
+  },
+  "carDetail": {
+    "badge": "Mashina tafsilotlari",
+    "backToCatalog": "Katalogga qaytish",
+    "specs": {
+      "year": "Ishlab chiqarilgan yili",
+      "mileage": "Yurgan masofasi",
+      "fuel": "Yoqilg'i turi",
+      "transmission": "Uzatmalar qutisi",
+      "city": "Shahar",
+      "color": "Rangi",
+      "bodyType": "Kuzov turi"
+    },
+    "addToCart": "Savatga qo'shish",
+    "goToCart": "Savatga o'tish вњ“",
+    "removeFromCart": "Savatdan olib tashlash",
+    "addToFavorites": "Sevimlilar",
+    "favorited": "Saqlandi",
+    "sellerLabel": "Sotuvchi va uchrashuv joyi",
+    "notFound": "Mashina topilmadi"
+  },
+  "sellPage": {
+    "badge": "Onlayn avto e'lon",
+    "title": "Mashinani onlayn sotish",
+    "subtitle": "Mashina ma'lumotlari, rangi, narxi va rasmlarini kiriting вЂ” bir necha daqiqada xaridorlar ko'radi.",
+    "sidebarTitle": "E'lon tayyorligi",
+    "publishBtn": "E'lonni joylashtirish",
+    "successTitle": "E'lon muvaffaqiyatli joylashtirildi!",
+    "successText": "{{car}} avtomobili katalogga qo'shildi va barcha xaridorlarga ko'rinmoqda.",
+    "viewListing": "E'lonni ko'rish",
+    "steps": {
+      "photos": "Rasmlar (1 tadan 10 tagacha)",
+      "nameModel": "Marka, model va nom",
+      "specsColor": "Rang va xususiyatlar",
+      "terms": "Bitim shartlari (Narx)",
+      "description": "Tavsif",
+      "location": "Bitim joyi",
+      "contact": "Aloqa ma'lumotlari"
+    },
+    "photos": {
+      "title": "Rasmlar (1 tadan 10 tagacha)",
+      "subtitle": "Tartibini ko'rish va asosiy rasmni belgilash uchun mashina suratlarini yuklang",
+      "chooseFiles": "Fayllarni tanlang",
+      "dragHint": "yoki ularni shu yerga tortib tashlang",
+      "formatsHint": "(JPG, PNG, WEBP, 16 MB gacha)",
+      "urlPlaceholder": "Yoki rasm URL manzilini kiriting...",
+      "addUrlBtn": "Qo'shish",
+      "cover": "Asosiy",
+      "remove": "Rasmni o'chirish"
+    },
+    "nameModel": {
+      "title": "Mashina nomi, markasi va modeli",
+      "subtitle": "Avtomobil markasi, modeli va qisqa e'lon sarlavhasini kiriting",
+      "brandLabel": "Marka",
+      "brandPlaceholder": "Markani tanlang",
+      "modelLabel": "Model",
+      "modelPlaceholder": "Masalan: Malibu 2, Cobalt, K5...",
+      "listingTitleLabel": "E'lon sarlavhasi (ixtiyoriy)",
+      "listingTitlePlaceholder": "Masalan: Chevrolet Malibu 2 Turbo Premier вЂ” ideal holatda"
+    },
+    "specs": {
+      "title": "Mashina rangi va xususiyatlari",
+      "subtitle": "Xaridorlar mashinangizni tezroq topishi uchun rang va texnik xususiyatlarni belgilang"
+    },
+    "terms": {
+      "title": "Bitim shartlari",
+      "subtitle": "Sotuv narxi va qo'shimcha kelishuv shartlarini belgilang",
+      "priceLabel": "Narxi ($ USD)",
+      "exchange": "Barter / Almashish mumkin"
+    },
+    "description": {
+      "title": "Tavsif",
+      "subtitle": "Masalan: В«Kraska toza, bir qo'l haydalgan, barcha texnik ko'rikdan o'tgan.В»",
+      "placeholder": "Mashinaning holati, qo'shimcha jihozlari va afzalliklari haqida batafsil yozing..."
+    },
+    "location": {
+      "title": "Bitim joyi",
+      "subtitle": "Xaridorlarga sotib olishni oson rejalashtirish va tezroq bog'lanish uchun haqiqiy uchrashuv joyini kiriting",
+      "detectBtn": "Joylashuvni aniqlashni yoqish",
+      "addressLabel": "Manzil",
+      "addressPlaceholder": "O'zbekiston, Toshkent, Furqat ko'chasi, 26",
+      "landmarkLabel": "Mo'ljal",
+      "landmarkPlaceholder": "Masalan: Sergeli avtobozori yoki Chorsu metro",
+      "canDeliverLabel": "Avtoservisda tekshiruv va yetkazib berishni tashkil qila olaman"
+    },
+    "auth": {
+      "title": "Avtorizatsiya",
+      "subtitle": "E'lonni joylashtirish uchun akkauntingizga kiring",
+      "loginRegisterBtn": "Kirish yoki ro'yxatdan o'tish"
+    },
+    "contact": {
+      "title": "Aloqa ma'lumotlari va usullari",
+      "subtitle": "Xaridorlar siz bilan qaysi usulda bog'lanishini tanlang",
+      "methodsLabel": "Aloqa usullari",
+      "methodPhone": "Telefon qo'ng'iroq",
+      "methodChat": "Ichki chat"
+    },
+    "errors": {
+      "loginRequired": "E'lonni joylashtirish uchun avval tizimga kiring.",
+      "brandModelRequired": "Mashina markasi va modelini kiriting.",
+      "priceRequired": "To'g'ri sotuv narxini kiriting.",
+      "descriptionRequired": "Tavsif kamida 10 ta belgidan iborat bo'lishi kerak.",
+      "submitFailed": "E'lonni saqlashda xatolik yuz berdi.",
+      "uploadFailed": "Rasm yuklashda xatolik yuz berdi. Qayta urinib ko'ring.",
+      "authFailed": "Demo hisobga kirishda xatolik."
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Sahifa topilmadi",
+    "subtitle": "Siz qidirayotgan sahifa ko'chirilgan, o'chirilgan yoki manzili noto'g'ri kiritilgan bo'lishi mumkin.",
+    "cta": "Bosh sahifaga qaytish"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var saved = localStorage.getItem('avtouz_theme');
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) {
+          meta.content = saved === 'light' || saved === 'dark' ? saved : 'light dark';
+        }
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var isDark = saved ? saved === 'dark' : prefersDark;
+        document.documentElement.classList.toggle('dark', isDark);
+        var lang = localStorage.getItem('avtouz_lang');
+        if (lang === 'uz' || lang === 'en') {
+          document.documentElement.lang = lang;
+        }
+      } catch (e) {}
+    </script>
+    <title>AvtoUz — O'zbekistonning zamonaviy avtomobil bozori</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

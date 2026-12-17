@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+.env.test
+

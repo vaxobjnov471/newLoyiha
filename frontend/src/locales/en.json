@@ -1,0 +1,554 @@
+{
+  "common": {
+    "brand": "Avto",
+    "brandAccent": "Uz",
+    "skipToContent": "Skip to main content",
+    "km": "km",
+    "year": "year",
+    "allBrands": "All brands",
+    "loading": "Loading...",
+    "backHome": "Back to home",
+    "stage2Notice": "Coming in Stage 2",
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "about": "About Us",
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "catalog": "Catalog",
+    "sellCar": "Sell Car",
+    "cart": "Cart",
+    "favorites": "Favorites",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "profile": "Profile",
+    "myListings": "My Listings",
+    "adminPanel": "Admin Panel",
+    "logout": "Log Out",
+    "lightLabel": "вЂ Light",
+    "darkLabel": "рџЊ™ Dark",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "primaryNav": "Primary navigation"
+  },
+  "hero": {
+    "badge": "#1 Modern Car Marketplace in Uzbekistan",
+    "title": "Find Your Dream Car",
+    "subtitle": "Verified vehicles, transparent pricing, and direct connection with sellers. Discover the right car in seconds.",
+    "browseCta": "Browse Catalog",
+    "sellCta": "Get Started Free",
+    "search": {
+      "brandLabel": "Brand",
+      "brandPlaceholder": "All brands",
+      "modelLabel": "Model or keyword",
+      "modelPlaceholder": "e.g. Malibu, K5, Model 3...",
+      "priceLabel": "Max Price ($)",
+      "pricePlaceholder": "e.g. 30000",
+      "submit": "Search"
+    },
+    "stats": {
+      "carsValue": "12,400+",
+      "carsLabel": "Verified Cars",
+      "sellersValue": "4,850+",
+      "sellersLabel": "Trusted Sellers",
+      "satisfactionValue": "98.6%",
+      "satisfactionLabel": "Happy Buyers"
+    }
+  },
+  "brands": {
+    "badge": "Brands",
+    "title": "Popular Car Brands",
+    "subtitle": "Explore the most searched automotive brands in one click",
+    "adsCount": "{{count}} listings"
+  },
+  "latestCars": {
+    "badge": "Fresh Listings",
+    "title": "Newly Added Cars",
+    "subtitle": "Hand-picked and recently verified vehicles ready for you",
+    "viewAll": "View All Cars"
+  },
+  "car": {
+    "fuel": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "electric": "Electric"
+    },
+    "transmission": {
+      "automatic": "Automatic",
+      "manual": "Manual"
+    },
+    "favoriteAdd": "Add to favorites",
+    "favoriteRemove": "Remove from favorites",
+    "addToCart": "Add to Cart",
+    "inCart": "In Cart",
+    "negotiable": "Negotiable",
+    "viewDetails": "Details",
+    "colors": {
+      "white": "White",
+      "black": "Black",
+      "silver": "Silver",
+      "gray": "Gray",
+      "blue": "Blue",
+      "red": "Red",
+      "emerald": "Green",
+      "pearl": "Pearl"
+    },
+    "bodyTypes": {
+      "sedan": "Sedan",
+      "suv": "SUV / Crossover",
+      "hatchback": "Hatchback",
+      "minivan": "Minivan",
+      "coupe": "Coupe"
+    }
+  },
+  "categories": {
+    "title": "Listings Board",
+    "budget": "Under $20,000",
+    "all": "All Listings"
+  },
+  "about": {
+    "badge": "About Us",
+    "title": "Making Car Buying & Selling Transparent and Effortless",
+    "description": "AvtoUz is a next-generation digital car marketplace connecting buyers and sellers across Uzbekistan. We build trust with clear vehicle histories, real market pricing, and zero middleman friction.",
+    "points": [
+      "Every listing goes through moderation and specification verification",
+      "Real-time market price benchmarks and smart search",
+      "Dedicated tools for both private owners and official dealerships"
+    ],
+    "cardTitle": "100% Transparent History",
+    "cardSubtitle": "Mileage, paint condition, and inspection records displayed upfront.",
+    "metricLabel": "Average time to sell",
+    "metricValue": "6 days"
+  },
+  "features": {
+    "badge": "Features",
+    "title": "Why Choose AvtoUz?",
+    "subtitle": "Modern tools crafted to make finding and selling vehicles faster and safer",
+    "items": [
+      {
+        "title": "Smart Search & Filters",
+        "description": "Filter by brand, model, year, price, fuel type, and city in milliseconds."
+      },
+      {
+        "title": "Verified Sellers",
+        "description": "Phone-verified private owners and certified dealerships with transparent ratings."
+      },
+      {
+        "title": "Fair Market Insights",
+        "description": "Compare similar vehicles side-by-side to spot great deals immediately."
+      },
+      {
+        "title": "Favorites & Watchlist",
+        "description": "Save cars you love and get notified when prices drop or new matches arrive."
+      },
+      {
+        "title": "2-Minute Listing",
+        "description": "Upload photos, fill key specs, and reach thousands of active buyers effortlessly."
+      },
+      {
+        "title": "Built for Every Screen",
+        "description": "Seamless responsive experience from 360px mobile screens to widescreen desktops."
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "title": "Simple, Transparent Plans",
+    "subtitle": "Flexible plans designed for private sellers and automotive dealerships alike",
+    "perMonth": "/mo",
+    "popularBadge": "Popular",
+    "choosePlan": "Choose Plan",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "description": "Ideal starter plan for individuals selling a personal vehicle.",
+        "features": [
+          "Up to 2 active listings per month",
+          "6 photos per listing",
+          "Standard search visibility",
+          "30-day listing duration"
+        ]
+      },
+      {
+        "name": "Premium",
+        "price": "$19",
+        "description": "Priority placement and analytics to sell your car much faster.",
+        "features": [
+          "Up to 10 active listings",
+          "20 HD photos per listing",
+          "TOP placement in search results",
+          "Verified badge & view analytics",
+          "24/7 priority support"
+        ]
+      },
+      {
+        "name": "Dealer",
+        "price": "$79",
+        "description": "Complete toolkit built for showrooms and high-volume dealers.",
+        "features": [
+          "Unlimited active listings",
+          "Branded dealership storefront",
+          "Multi-user team access",
+          "CRM & API integration",
+          "Dedicated account manager"
+        ]
+      }
+    ],
+    "currentPlan": "Current plan",
+    "payment": {
+      "title": "Upgrade your plan",
+      "subtitle": "Confirm your plan to unlock premium features",
+      "selectedPlan": "Selected plan",
+      "secureTitle": "Secure checkout",
+      "secureText": "Payment details are sent over an encrypted channel. In this demo, no real card is charged.",
+      "authRequiredTitle": "Create an account to continue",
+      "authRequiredText": "You need an account before upgrading. After registration, this checkout will open automatically.",
+      "createAccount": "Create account",
+      "contactTitle": "Contact info",
+      "contactSubtitle": "Enter your phone number so we can contact you about this plan.",
+      "phoneLabel": "Phone number",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "phoneError": "Enter a valid phone number.",
+      "cardTitle": "Card details",
+      "cardSubtitle": "Enter your card details to complete the upgrade.",
+      "holderLabel": "Cardholder name",
+      "holderPlaceholder": "Full name",
+      "cardNumberLabel": "Card number",
+      "expiryLabel": "Expiry date",
+      "demoNote": "Demo only: no real payment is taken, your plan is activated instantly.",
+      "freeTitle": "Free plan",
+      "freeText": "No card needed. Activate the Free plan and your account will be updated immediately.",
+      "processing": "Processing...",
+      "payCta": "Pay {{price}}",
+      "activateFree": "Activate Free plan",
+      "loggedInAs": "Signed in as {{email}}",
+      "loginHint": "Sign in or create an account to upgrade.",
+      "cardNumberError": "Enter a valid card number.",
+      "expiryError": "Enter expiry as MM/YY.",
+      "holderError": "Enter the cardholder name.",
+      "genericError": "Couldn't complete the upgrade. Please try again.",
+      "success": "{{plan}} plan activated successfully!"
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "Trusted by Drivers Across Uzbekistan",
+    "subtitle": "Real stories from buyers and dealers using AvtoUz every day",
+    "items": [
+      {
+        "name": "Sardorbek Karimov",
+        "role": "Tashkent вЂў Kia K5 Buyer",
+        "quote": "The search experience is super clean and fast. I found my Kia K5 within a week and met the owner directly for a full inspection."
+      },
+      {
+        "name": "Madina Rakhimova",
+        "role": "Samarkand вЂў Chevrolet Tracker Owner",
+        "quote": "Posting my car took just a couple of minutes. With the Premium boost, I sold my Tracker in 4 days. Love the modern dark interface too!"
+      },
+      {
+        "name": "Jasur Toshmatov",
+        "role": "Apex Auto Showroom Director",
+        "quote": "The Dealer plan boosted our showroom leads by 40%. Managing inventory and tracking buyer interest from one dashboard is effortless."
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about getting started on AvtoUz",
+    "items": [
+      {
+        "q": "Is it free to list a car on AvtoUz?",
+        "a": "Yes! On our Free plan you can publish up to 2 active listings per month at no cost. You can upgrade to Premium anytime for faster visibility."
+      },
+      {
+        "q": "How are vehicles verified?",
+        "a": "Every listing undergoes moderation and specification checks. Buyers can also request pre-purchase inspections with our partner service centers."
+      },
+      {
+        "q": "How do I contact a seller?",
+        "a": "Once signed in, each listing reveals the seller's verified phone number and direct messaging options."
+      },
+      {
+        "q": "How are payments secured?",
+        "a": "Plan subscriptions are processed over encrypted channels, while vehicle ownership transfers happen officially through notary or dealer contracts."
+      },
+      {
+        "q": "When will full catalog filters and cart features launch?",
+        "a": "Advanced catalog filters, cart, favorites persistence, and full car CRUD management are scheduled for Stage 2."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Find or Sell Your Next Car?",
+    "subtitle": "Create a free account today and join Uzbekistan's smartest automotive marketplace.",
+    "primary": "Create Free Account",
+    "secondary": "Contact Us"
+  },
+  "footer": {
+    "description": "Uzbekistan's trusted and modern automotive marketplace. Transparent pricing and seamless design.",
+    "navigation": "Pages",
+    "sections": "Sections",
+    "contacts": "Contact",
+    "address": "Namangan",
+    "hours": "MonвЂ“Sat: 09:00 вЂ“ 20:00",
+    "rights": "В© {{year}} AvtoUz. All rights reserved."
+  },
+  "contact": {
+    "badge": "Support Center",
+    "title": "Get in Touch",
+    "subtitle": "Have a question, partnership inquiry, or need assistance? Send us a message anytime.",
+    "formTitle": "Send a Message",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.uz",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "e.g. Partnership inquiry",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Write your message here...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "successTitle": "Message Sent Successfully!",
+    "successText": "Our team will get back to you shortly. Your inquiry has been saved.",
+    "sendAnother": "Send another message",
+    "info": {
+      "addressTitle": "Address",
+      "addressValue": "108 Amir Temur Avenue, Yunusabad District, Tashkent",
+      "phoneTitle": "Phone",
+      "phoneValue": "+998 71 200 45 00",
+      "emailTitle": "Email",
+      "emailValue": "support@avto.uz",
+      "hoursTitle": "Working Hours",
+      "hoursValue": "Monday вЂ“ Saturday: 09:00 вЂ“ 20:00",
+      "mapTitle": "Our Tashkent Office",
+      "mapSubtitle": "108 Amir Temur Ave вЂў Near Bodomzor Metro Station"
+    },
+    "validation": {
+      "nameMin": "Name must be at least 2 characters",
+      "emailInvalid": "Please enter a valid email address",
+      "subjectMin": "Subject must be at least 3 characters",
+      "messageMin": "Message must be at least 10 characters"
+    }
+  },
+  "auth": {
+    "login": {
+      "badge": "Welcome Back",
+      "title": "Sign In to AvtoUz",
+      "subtitle": "Access your saved cars, listings, and marketplace tools",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "user@avto.uz",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "submit": "Sign In",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Create account",
+      "demoTitle": "One-click Demo Account Fill:",
+      "fillUser": "Fill User Demo",
+      "fillAdmin": "Fill Admin Demo",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "invalidCredentials": "Invalid email or password",
+      "redirectNotice": "Please sign in first to access that page."
+    },
+    "register": {
+      "badge": "New Account",
+      "title": "Create Your Account",
+      "subtitle": "Join for free and start browsing or listing vehicles in seconds",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Azamat Alimov",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@example.uz",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Minimum 6 characters",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Repeat your password",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Sign In",
+      "emailExists": "An account with this email already exists",
+      "registerFailed": "Registration failed. Please try again."
+    },
+    "validation": {
+      "nameMin": "Name must be at least 2 characters",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneInvalid": "Enter phone in +998 XX XXX XX XX format",
+      "passwordMin": "Password must be at least 6 characters",
+      "passwordMismatch": "Passwords do not match"
+    }
+  },
+  "carsPage": {
+    "badge": "Vehicle Catalog",
+    "title": "Vehicle Catalog",
+    "subtitle": "Browse all {{count}} verified vehicles. Use filters to find your ideal match.",
+    "activeQuery": "Active Search",
+    "clearQuery": "Clear",
+    "allFuels": "All fuel types",
+    "sortLabel": "Sort by",
+    "sort": {
+      "newest": "Newest first",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "yearDesc": "Year: Newest"
+    },
+    "emptyTitle": "No matching cars found",
+    "emptyText": "Try adjusting your search query or clear filters to see all vehicles."
+  },
+  "favoritesPage": {
+    "title": "Favorite Cars",
+    "subtitle": "Cars you saved ({{count}}).",
+    "emptyTitle": "Your favorites list is empty",
+    "emptyText": "Tap the heart icon on any car to save it here."
+  },
+  "cartPage": {
+    "title": "Shopping Cart",
+    "subtitle": "Vehicles added to your cart ({{count}}).",
+    "emptyTitle": "Your cart is empty",
+    "emptyText": "Browse the catalog and click Add to Cart on any vehicle.",
+    "clearCart": "Clear Cart",
+    "summaryTitle": "Order Summary",
+    "itemsCount": "Vehicles",
+    "totalLabel": "Total",
+    "noteLabel": "Note (optional)",
+    "notePlaceholder": "e.g. Would like to inspect tomorrow at 10:00",
+    "checkoutBtn": "Submit Request",
+    "nameRequired": "Please enter your name",
+    "phoneRequired": "Please enter a valid phone number",
+    "checkoutError": "Failed to submit order",
+    "orderSuccessTitle": "Request Submitted!",
+    "orderSuccessText": "Order ID: {{id}}. Total: {{total}}. Our manager will contact you shortly."
+  },
+  "listingsPage": {
+    "title": "My Listings",
+    "subtitle": "Vehicles you have listed ({{count}}).",
+    "emptyTitle": "You have no listings yet",
+    "emptyText": "List your first car online in just a couple of minutes.",
+    "deleteBtn": "Delete Listing"
+  },
+  "adminPage": {
+    "title": "Admin Dashboard",
+    "subtitle": "All listings in the system ({{count}})."
+  },
+  "carDetail": {
+    "badge": "Vehicle Details",
+    "backToCatalog": "Back to Catalog",
+    "specs": {
+      "year": "Model Year",
+      "mileage": "Mileage",
+      "fuel": "Fuel Type",
+      "transmission": "Transmission",
+      "city": "City",
+      "color": "Color",
+      "bodyType": "Body Type"
+    },
+    "addToCart": "Add to Cart",
+    "goToCart": "In Cart вњ“ вЂ” View Cart",
+    "removeFromCart": "Remove from Cart",
+    "addToFavorites": "Favorite",
+    "favorited": "Saved",
+    "sellerLabel": "Seller & Deal Location",
+    "notFound": "Vehicle not found"
+  },
+  "sellPage": {
+    "badge": "Online Car Listing",
+    "title": "Sell Your Car Online",
+    "subtitle": "Add photos, brand, model, color, price and location вЂ” reach thousands of buyers fast.",
+    "sidebarTitle": "Listing Progress",
+    "publishBtn": "Publish Listing",
+    "successTitle": "Listing Published!",
+    "successText": "{{car}} is now live in the AvtoUz catalog.",
+    "viewListing": "View Listing",
+    "steps": {
+      "photos": "Photos (1 to 10)",
+      "nameModel": "Brand, Model & Title",
+      "specsColor": "Color & Specifications",
+      "terms": "Deal Terms (Price)",
+      "description": "Description",
+      "location": "Deal Location",
+      "contact": "Contact Details"
+    },
+    "photos": {
+      "title": "Photos (1 to 10)",
+      "subtitle": "Upload vehicle photos; the first photo will be used as the cover image",
+      "chooseFiles": "Choose Files",
+      "dragHint": "or drag and drop them here",
+      "formatsHint": "(JPG, PNG, WEBP, up to 16 MB)",
+      "urlPlaceholder": "Or paste an image URL...",
+      "addUrlBtn": "Add",
+      "cover": "Cover",
+      "remove": "Remove photo"
+    },
+    "nameModel": {
+      "title": "Car Brand, Model & Title",
+      "subtitle": "Specify the vehicle make, model and short listing headline",
+      "brandLabel": "Brand",
+      "brandPlaceholder": "Select brand",
+      "modelLabel": "Model",
+      "modelPlaceholder": "e.g. Malibu 2, Cobalt, K5...",
+      "listingTitleLabel": "Listing Title (optional)",
+      "listingTitlePlaceholder": "e.g. Chevrolet Malibu 2 Turbo Premier вЂ” mint condition"
+    },
+    "specs": {
+      "title": "Car Color & Specifications",
+      "subtitle": "Help buyers find your vehicle faster with accurate color and tech specs"
+    },
+    "terms": {
+      "title": "Deal Terms",
+      "subtitle": "Set your asking price and deal preferences",
+      "priceLabel": "Price ($ USD)",
+      "exchange": "Trade-in / Exchange possible"
+    },
+    "description": {
+      "title": "Description",
+      "subtitle": "Example: \"Original paint, single owner, full service history.\"",
+      "placeholder": "Describe the car condition, features, and history..."
+    },
+    "location": {
+      "title": "Deal Location",
+      "subtitle": "Enter a convenient meeting location so buyers can inspect the car easily",
+      "detectBtn": "Detect my location",
+      "addressLabel": "Address",
+      "addressPlaceholder": "Uzbekistan, Tashkent, Furqat St, 26",
+      "landmarkLabel": "Landmark",
+      "landmarkPlaceholder": "e.g. Sergeli Car Market or Chorsu Metro",
+      "canDeliverLabel": "I can arrange service inspection and delivery"
+    },
+    "auth": {
+      "title": "Authorization",
+      "subtitle": "Sign in to your account to publish your listing",
+      "loginRegisterBtn": "Sign in or Register"
+    },
+    "contact": {
+      "title": "Contact Information & Methods",
+      "subtitle": "Choose how buyers can reach you",
+      "methodsLabel": "Contact Methods",
+      "methodPhone": "Phone Call",
+      "methodChat": "In-app Chat"
+    },
+    "errors": {
+      "loginRequired": "Please sign in first to publish your listing.",
+      "brandModelRequired": "Please enter car brand and model.",
+      "priceRequired": "Please enter a valid price.",
+      "descriptionRequired": "Description must be at least 10 characters.",
+      "submitFailed": "Failed to publish listing.",
+      "uploadFailed": "Image upload failed. Please try again.",
+      "authFailed": "Demo sign-in failed."
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "subtitle": "The page you are looking for might have been moved, removed, or never existed.",
+    "cta": "Back to Home"
+  }
+}
